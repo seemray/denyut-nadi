@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Klasifikasi Denyut Nadi</title>
+
+    <script>
+        function cekDenyut() {
+
+            // Variable
+            let denyut = document.getElementById("denyut").value;
+
+            // If Condition
+            if (denyut > 100) {
+                document.getElementById("hasil").innerHTML =
+                    "Kategori: Tinggi";
+            } else {
+                document.getElementById("hasil").innerHTML =
+                    "Kategori: Normal";
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>Klasifikasi Denyut Nadi</h2>
+
+    <label>Masukkan denyut nadi:</label>
+    <input type="number" id="denyut">
+
+    <button onclick="cekDenyut()">Cek</button>
+
+    <h3 id="hasil"></h3>
+
+</body>
+</html>
